@@ -6,9 +6,11 @@
 
 Bodycam in virtual reality, with a zombie mode. Windows 10 / 11.
 
-## [⬇ Download BodycamVR-0.2.2.zip](../../releases/download/v0.2.2/BodycamVR-0.2.2.zip)
+## [⬇ Download BodycamVR-0.2.3.zip](../../releases/download/v0.2.3/BodycamVR-0.2.3.zip)
 
 > **Test version.** Never tried yet on another PC than mine, nor by two players together. Something wrong? [Tell me here](../../issues/new/choose).
+
+> **Version 0.2.2 did not open ("MGEN cannot open"). Please take 0.2.3 above.**
 
 1. Buy Bodycam on Steam. You need 180 GB free during the installation: 0.9 is downloaded to get the zombie mode out of it, then the rest is deleted. **In the end, 85 GB stay used.** Without the zombie mode: 65 GB.
 2. Download the zip with the link above, right-click it > **Extract All**.
@@ -29,9 +31,11 @@ Bodycam in virtual reality, with a zombie mode. Windows 10 / 11.
 
 Bodycam en réalité virtuelle, avec un mode zombie. Windows 10 / 11.
 
-## [⬇ Télécharger BodycamVR-0.2.2.zip](../../releases/download/v0.2.2/BodycamVR-0.2.2.zip)
+## [⬇ Télécharger BodycamVR-0.2.3.zip](../../releases/download/v0.2.3/BodycamVR-0.2.3.zip)
 
 > **Version d'essai.** Jamais essayée sur un autre PC que le mien, ni à deux joueurs. Un problème ? [Dis-le ici](../../issues/new/choose).
+
+> **La version 0.2.2 ne s'ouvrait pas (« MGEN cannot open »). Prends la 0.2.3 ci-dessus.**
 
 1. Achète Bodycam sur Steam. Il faut 180 Go libres pendant l'installation : la 0.9 est téléchargée pour en sortir le mode zombie, puis le reste est effacé. **À la fin, il reste 85 Go utilisés.** Sans le mode zombie : 65 Go.
 2. Télécharge le zip avec le lien ci-dessus, clic droit dessus > **Extraire tout**.

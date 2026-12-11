@@ -6,7 +6,7 @@ body:
     attributes:
       label: "Version"
       description: "It is in the name of the zip. / Elle est dans le nom du zip."
-      placeholder: "0.2.2"
+      placeholder: "0.2.3"
     validations:
       required: true
   - type: input
