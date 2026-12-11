@@ -25,6 +25,13 @@ Bodycam in virtual reality, with a zombie mode. Windows 10 / 11.
 - **You already have the old Bodycam (0.8.12)?** It is not downloaded again: click **I already have the old Bodycam** if it is not found by itself.
 - **No game file is in the zip.** Steam downloads the game with your own account.
 - **Your normal Steam version of Bodycam is never touched.** To go back: the same file, then **Uninstall**.
+### Updating
+
+1. Download the newest zip from the link at the top of this page, then right-click it > **Extract All**.
+2. Double-click `INSTALL-BODYCAM-VR.bat`, then click **Update / repair**.
+
+That's all. The game is not downloaded again and your settings are kept. Nothing updates by itself, so come back to this page from time to time: the version number is in the name of the zip. Old versions are removed from this page.
+
 - Not official. Bodycam is a game by Reissad Studio. Thanks to praydog (UEVR) and to everyone listed in the zip (`files/licences/CREDITS.txt`).
 
 ## Français
@@ -50,4 +57,11 @@ Bodycam en réalité virtuelle, avec un mode zombie. Windows 10 / 11.
 - **Tu as déjà l'ancienne Bodycam (0.8.12) ?** Elle n'est pas retéléchargée : clique **J'ai déjà l'ancienne Bodycam** si elle n'est pas trouvée toute seule.
 - **Aucun fichier du jeu n'est dans le zip.** Steam télécharge le jeu avec ton compte.
 - **Ta version normale de Bodycam sur Steam n'est jamais touchée.** Pour revenir en arrière : le même fichier, puis **Désinstaller**.
+### Mise à jour
+
+1. Télécharge le dernier zip avec le lien en haut de cette page, puis clic droit > **Extraire tout**.
+2. Double-clique sur `INSTALL-BODYCAM-VR.bat`, puis clique sur **Mettre à jour / réparer**.
+
+C'est tout. Le jeu n'est pas retéléchargé et tes réglages sont gardés. Rien ne se met à jour tout seul : repasse sur cette page de temps en temps, le numéro de version est dans le nom du zip. Les anciennes versions sont retirées de cette page.
+
 - Paquet non officiel. Bodycam est un jeu de Reissad Studio. Merci à praydog (UEVR) et à tous ceux cités dans le zip (`files/licences/CREDITS.txt`).
