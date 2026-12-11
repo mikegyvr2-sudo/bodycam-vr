@@ -8,7 +8,7 @@ The full guide.
 
 - **Bodycam bought on Steam.** No need to have it installed.
 - **A VR headset** plugged into the PC, or wireless (Virtual Desktop, Steam Link, Air Link).
-- **180 GB free** on the Steam drive during the installation; about 85 GB stay used at the end. **Without the zombie mode: 65 GB.**
+- **180 GB free** on the Steam drive, but only during the installation: version 0.9 has to be downloaded to get the zombie mode out of it. The installer keeps only the zombie mode and deletes the rest: **in the end, 85 GB stay used.** Without the zombie mode: 65 GB.
 - **Internet**: Steam downloads 60 GB for the game, then 62 for the zombie mode. The zip itself is small.
 
 ## Install
@@ -18,6 +18,14 @@ The full guide.
 3. Double-click `INSTALL-BODYCAM-VR.bat`. Blue Windows warning? "More info" > "Run anyway".
 4. Choose your headset. If you do not want the zombie mode, untick its box. Click **INSTALL**: everything follows by itself.
 5. At the end, put your headset on and click **PLAY**.
+
+## You already have the old Bodycam (0.8.12)
+
+Same file, same INSTALL button: it is not downloaded again. If the installer does not find it by itself, click **I already have the old Bodycam** and show its folder.
+
+- If it is in place of the Steam game (`steamapps\common\Bodycam`), it is copied elsewhere, so that Steam does not update it. The copy takes 60 GB; yours is not touched.
+- If it is in the download folder of the Steam console (`steamapps\content`), it is moved to `Bodycam_VR`, at the root of the drive.
+- Anywhere else, it is used where it is. Uninstalling never deletes it.
 
 ## What the installation does
 

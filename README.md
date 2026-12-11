@@ -6,11 +6,11 @@
 
 Bodycam in virtual reality, with a zombie mode. Windows 10 / 11.
 
-## [⬇ Download BodycamVR-0.2.1.zip](../../releases/download/v0.2.1/BodycamVR-0.2.1.zip)
+## [⬇ Download BodycamVR-0.2.2.zip](../../releases/download/v0.2.2/BodycamVR-0.2.2.zip)
 
 > **Test version.** Never tried yet on another PC than mine, nor by two players together. Something wrong? [Tell me here](../../issues/new/choose).
 
-1. Buy Bodycam on Steam. You need 180 GB free, or 65 without the zombie mode.
+1. Buy Bodycam on Steam. You need 180 GB free during the installation: 0.9 is downloaded to get the zombie mode out of it, then the rest is deleted. **In the end, 85 GB stay used.** Without the zombie mode: 65 GB.
 2. Download the zip with the link above, right-click it > **Extract All**.
 3. Double-click `INSTALL-BODYCAM-VR.bat`, then click **INSTALL**. Everything follows by itself.
 
@@ -20,6 +20,7 @@ Bodycam in virtual reality, with a zombie mode. Windows 10 / 11.
 
 ### [Full guide](GUIDE-EN.md) · [PDF](GUIDE-EN.pdf)
 
+- **You already have the old Bodycam (0.8.12)?** It is not downloaded again: click **I already have the old Bodycam** if it is not found by itself.
 - **No game file is in the zip.** Steam downloads the game with your own account.
 - **Your normal Steam version of Bodycam is never touched.** To go back: the same file, then **Uninstall**.
 - Not official. Bodycam is a game by Reissad Studio. Thanks to praydog (UEVR) and to everyone listed in the zip (`files/licences/CREDITS.txt`).
@@ -28,11 +29,11 @@ Bodycam in virtual reality, with a zombie mode. Windows 10 / 11.
 
 Bodycam en réalité virtuelle, avec un mode zombie. Windows 10 / 11.
 
-## [⬇ Télécharger BodycamVR-0.2.1.zip](../../releases/download/v0.2.1/BodycamVR-0.2.1.zip)
+## [⬇ Télécharger BodycamVR-0.2.2.zip](../../releases/download/v0.2.2/BodycamVR-0.2.2.zip)
 
 > **Version d'essai.** Jamais essayée sur un autre PC que le mien, ni à deux joueurs. Un problème ? [Dis-le ici](../../issues/new/choose).
 
-1. Achète Bodycam sur Steam. Il faut 180 Go libres, ou 65 sans le mode zombie.
+1. Achète Bodycam sur Steam. Il faut 180 Go libres pendant l'installation : la 0.9 est téléchargée pour en sortir le mode zombie, puis le reste est effacé. **À la fin, il reste 85 Go utilisés.** Sans le mode zombie : 65 Go.
 2. Télécharge le zip avec le lien ci-dessus, clic droit dessus > **Extraire tout**.
 3. Double-clique sur `INSTALL-BODYCAM-VR.bat`, puis clique **INSTALLER**. Tout s'enchaîne.
 
@@ -42,6 +43,7 @@ Bodycam en réalité virtuelle, avec un mode zombie. Windows 10 / 11.
 
 ### [Guide complet](GUIDE-FR.md) · [PDF](GUIDE-FR.pdf)
 
+- **Tu as déjà l'ancienne Bodycam (0.8.12) ?** Elle n'est pas retéléchargée : clique **J'ai déjà l'ancienne Bodycam** si elle n'est pas trouvée toute seule.
 - **Aucun fichier du jeu n'est dans le zip.** Steam télécharge le jeu avec ton compte.
 - **Ta version normale de Bodycam sur Steam n'est jamais touchée.** Pour revenir en arrière : le même fichier, puis **Désinstaller**.
 - Paquet non officiel. Bodycam est un jeu de Reissad Studio. Merci à praydog (UEVR) et à tous ceux cités dans le zip (`files/licences/CREDITS.txt`).

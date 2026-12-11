@@ -8,7 +8,7 @@ Le guide complet.
 
 - **Bodycam acheté sur Steam.** Pas besoin de l'avoir installé.
 - **Un casque VR** branché au PC, ou sans fil (Virtual Desktop, Steam Link, Air Link).
-- **180 Go libres** sur le disque où est Steam, le temps de l'installation ; à la fin, il en reste environ 85 d'utilisés. **Sans le mode zombie : 65 Go.**
+- **180 Go libres** sur le disque où est Steam, mais seulement pendant l'installation : il faut télécharger la version 0.9 pour en sortir le mode zombie. L'installateur garde seulement le mode zombie et efface le reste : **à la fin, il reste 85 Go utilisés.** Sans le mode zombie : 65 Go.
 - **Internet** : Steam télécharge 60 Go pour le jeu, puis 62 pour le mode zombie. Le zip, lui, est petit.
 
 ## Installer
@@ -18,6 +18,14 @@ Le guide complet.
 3. Double-clique sur `INSTALL-BODYCAM-VR.bat`. Si Windows affiche un écran bleu : « Informations complémentaires » > « Exécuter quand même ».
 4. Choisis ton casque. Si tu ne veux pas du mode zombie, décoche sa case. Clique **INSTALLER** : tout s'enchaîne.
 5. À la fin, mets ton casque et clique **JOUER**.
+
+## Tu as déjà l'ancienne Bodycam (0.8.12)
+
+Même fichier, même bouton INSTALLER : elle n'est pas retéléchargée. Si l'installateur ne la trouve pas tout seul, clique **J'ai déjà l'ancienne Bodycam** et montre son dossier.
+
+- Si elle est à la place du jeu Steam (`steamapps\common\Bodycam`), il la copie à part, pour que Steam ne la mette pas à jour. La copie prend 60 Go ; la tienne n'est pas touchée.
+- Si elle est dans le dossier de téléchargement de la console Steam (`steamapps\content`), il la range dans `Bodycam_VR`, à la racine du disque.
+- Ailleurs, elle sert là où elle est. Désinstaller ne l'efface jamais.
 
 ## Ce que fait l'installation
 
