@@ -1,0 +1,49 @@
+name: "Problem / Problème"
+description: "Something does not work. / Quelque chose ne marche pas."
+body:
+  - type: input
+    id: version
+    attributes:
+      label: "Version"
+      description: "It is in the name of the zip. / Elle est dans le nom du zip."
+      placeholder: "0.2.1"
+    validations:
+      required: true
+  - type: input
+    id: headset
+    attributes:
+      label: "Headset / Casque"
+      description: "And how it is connected. / Et comment il est branché."
+      placeholder: "Quest 3, Virtual Desktop"
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: "Graphics card / Carte graphique"
+      placeholder: "RTX 4070"
+    validations:
+      required: true
+  - type: dropdown
+    id: when
+    attributes:
+      label: "When? / Quand ?"
+      options:
+        - "Installing / Installation"
+        - "Starting the game / Lancement du jeu"
+        - "Playing / En jeu"
+        - "Playing with others / À plusieurs"
+        - "Uninstalling / Désinstallation"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happens? / Que se passe-t-il ?"
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: "Installer log / Journal de l'installateur"
+      description: 'Drag the file "files\journal-installation.txt" here (in the folder you extracted). This page is public: read the file first. / Glisse ici le fichier "files\journal-installation.txt" (dans le dossier extrait). Cette page est publique : relis le fichier avant.'
