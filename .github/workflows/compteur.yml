@@ -1,0 +1,43 @@
+# Download counter: GitHub only gives totals, so this keeps the history in the "compteur" branch.
+name: compteur
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/compteur.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: compteur
+jobs:
+  compteur:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          ORIGINE: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+        run: |
+          set -euo pipefail
+          git clone -q --depth 1 --branch compteur "$ORIGINE" releve
+          cd releve
+          gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '.[] | select(.draft | not) | . as $r | .assets[] | select(.name | endswith(".zip")) | [.id, ($r.tag_name | ltrimstr("v")), .download_count, $r.published_at] | @tsv' > ../lu.tsv
+          heure="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          avant="$(cat controle.txt)"
+          while IFS=$'\t' read -r id v n publie; do
+            grep -q ";$id;" historique.csv || echo "$publie;$id;$v;0" >> historique.csv
+            vieux="$(awk -F';' -v i="$id" '$2 == i && $4 + 0 > m { m = $4 + 0 } END { print m + 0 }' historique.csv)"
+            if [ "$n" -gt "$vieux" ]; then
+              if [[ "$avant" > "$publie" ]]; then echo "$avant;$id;$v;$vieux" >> historique.csv; fi
+              echo "$heure;$id;$v;$n" >> historique.csv
+            fi
+          done < ../lu.tsv
+          echo "$heure" > controle.txt
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -q --amend --reset-author -m "Compteur $heure"
+          git push -q --force origin HEAD:compteur
+          tail -n 5 historique.csv
