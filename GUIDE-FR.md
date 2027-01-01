@@ -20,6 +20,10 @@ Le guide complet.
 5. Choisis ton casque. Si tu ne veux pas du mode zombie, décoche sa case. Clique **INSTALLER** : tout s'enchaîne.
 6. À la fin, mets ton casque et clique **JOUER**.
 
+## Choisir le disque du jeu
+
+Par défaut, le jeu va sur le disque de Steam. Tu peux en choisir un autre : **Choisir le disque** avant l'installation, **Changer de disque** après. Steam télécharge toujours sur son propre disque (environ 60 Go) et il y faut encore cette place pendant le téléchargement ; le jeu est ensuite déplacé.
+
 ## Tu as déjà l'ancienne Bodycam (0.8.12)
 
 Même fichier, même bouton INSTALLER : elle n'est pas retéléchargée. Si l'installateur ne la trouve pas tout seul, clique **J'ai déjà l'ancienne Bodycam** et montre son dossier.

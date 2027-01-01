@@ -14,8 +14,8 @@ Bodycam in virtual reality, with a zombie mode. Windows 10 / 11.
 
 | Download | Language at start |
 |---|---|
-| **[⬇ BodycamVR-0.2.4-EN.zip](../../releases/download/v0.2.4/BodycamVR-0.2.4-EN.zip)** | English |
-| **[⬇ BodycamVR-0.2.4-FR.zip](../../releases/download/v0.2.4/BodycamVR-0.2.4-FR.zip)** | Français |
+| **[⬇ BodycamVR-0.2.5-EN.zip](../../releases/download/v0.2.5/BodycamVR-0.2.5-EN.zip)** | English |
+| **[⬇ BodycamVR-0.2.5-FR.zip](../../releases/download/v0.2.5/BodycamVR-0.2.5-FR.zip)** | Français |
 
 - Take **one** of them. Same mod, same files: only the language selected at start differs (installer, headset menu, zombie mode).
 - You can still change the language on the first screen, or later in the headset menu.
@@ -23,7 +23,7 @@ Bodycam in virtual reality, with a zombie mode. Windows 10 / 11.
 
 ### New player: install
 
-1. Buy Bodycam on Steam. You need 180 GB free during the installation; **85 GB stay used** (65 GB without the zombie mode).
+1. Buy Bodycam on Steam. You need 180 GB free during the installation; **85 GB stay used** (65 GB without the zombie mode). New in 0.2.5: you can put the game on another drive (**Choose the drive** before installing, **Change drive** afterwards); Steam still needs room on its own drive while it downloads (about 60 GB).
 2. Download your zip. Right-click it > **Extract All**.
 3. Double-click `INSTALL-BODYCAM-VR.bat`.
 4. Press your language on the first screen.
@@ -111,8 +111,8 @@ Bodycam en réalité virtuelle, avec un mode zombie. Windows 10 / 11.
 
 | Télécharger | Langue au départ |
 |---|---|
-| **[⬇ BodycamVR-0.2.4-FR.zip](../../releases/download/v0.2.4/BodycamVR-0.2.4-FR.zip)** | Français |
-| **[⬇ BodycamVR-0.2.4-EN.zip](../../releases/download/v0.2.4/BodycamVR-0.2.4-EN.zip)** | English |
+| **[⬇ BodycamVR-0.2.5-FR.zip](../../releases/download/v0.2.5/BodycamVR-0.2.5-FR.zip)** | Français |
+| **[⬇ BodycamVR-0.2.5-EN.zip](../../releases/download/v0.2.5/BodycamVR-0.2.5-EN.zip)** | English |
 
 - Prends-en **un seul**. Même mod, mêmes fichiers : seule la langue choisie au départ change (installateur, menu du casque, mode zombie).
 - Tu peux encore changer de langue sur le premier écran, ou plus tard dans le menu du casque.
@@ -120,7 +120,7 @@ Bodycam en réalité virtuelle, avec un mode zombie. Windows 10 / 11.
 
 ### Nouveau joueur : installer
 
-1. Achète Bodycam sur Steam. Il faut 180 Go libres pendant l'installation ; **85 Go restent utilisés** (65 Go sans le mode zombie).
+1. Achète Bodycam sur Steam. Il faut 180 Go libres pendant l'installation ; **85 Go restent utilisés** (65 Go sans le mode zombie). Nouveau en 0.2.5 : tu peux mettre le jeu sur un autre disque (**Choisir le disque** avant l'installation, **Changer de disque** après) ; Steam demande encore de la place sur son propre disque pendant le téléchargement (environ 60 Go).
 2. Télécharge ton zip. Clic droit dessus > **Extraire tout**.
 3. Double-clique sur `INSTALL-BODYCAM-VR.bat`.
 4. Appuie sur ta langue au premier écran.

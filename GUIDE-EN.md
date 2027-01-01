@@ -20,6 +20,10 @@ The full guide.
 5. Choose your headset. If you do not want the zombie mode, untick its box. Click **INSTALL**: everything follows by itself.
 6. At the end, put your headset on and click **PLAY**.
 
+## Choosing the drive of the game
+
+By default, the game goes to the Steam drive. You can pick another one: **Choose the drive** before installing, **Change drive** afterwards. Steam always downloads to its own drive (about 60 GB) and still needs that room there during the download; the game is then moved.
+
 ## You already have the old Bodycam (0.8.12)
 
 Same file, same INSTALL button: it is not downloaded again. If the installer does not find it by itself, click **I already have the old Bodycam** and show its folder.
