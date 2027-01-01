@@ -16,8 +16,9 @@ Le guide complet.
 1. Ouvre Steam et connecte-toi.
 2. Clic droit sur le zip > **« Extraire tout »**. Ne lance rien depuis l'intérieur du zip.
 3. Double-clique sur `INSTALL-BODYCAM-VR.bat`. Si Windows affiche un écran bleu : « Informations complémentaires » > « Exécuter quand même ».
-4. Choisis ton casque. Si tu ne veux pas du mode zombie, décoche sa case. Clique **INSTALLER** : tout s'enchaîne.
-5. À la fin, mets ton casque et clique **JOUER**.
+4. **Choisis ta langue** (English ou Français) sur le premier écran : ce choix règle aussi le menu dans le jeu.
+5. Choisis ton casque. Si tu ne veux pas du mode zombie, décoche sa case. Clique **INSTALLER** : tout s'enchaîne.
+6. À la fin, mets ton casque et clique **JOUER**.
 
 ## Tu as déjà l'ancienne Bodycam (0.8.12)
 
@@ -44,15 +45,42 @@ Tu peux arrêter à tout moment : la prochaine fois, ça reprend où ça en éta
 
 - Toujours avec l'icône **BODYCAM VR** du Bureau. **Jamais depuis Steam** : c'est l'autre version, celle avec l'anti-triche.
 - Le mode zombie : voir [Jouer aux zombies](#jouer-aux-zombies).
-- Menu du mod VR : appuie sur les deux sticks en même temps, ou touche `Inser` du clavier. La page **FrameGen**, entrée **MGEN Zeus**, règle les images générées (x2, x3). Elle demande le choix OpenXR.
+- Menu du mod VR : appuie sur les deux sticks en même temps, ou touche `Inser` du clavier. **MGEN Zeus** est la génération d'images. Elle choisit seule entre x2, x3 et x4. Elle demande le choix OpenXR.
 
 ## Jouer à plusieurs
 
 - **Pas encore essayé.** Chacun doit installer ce paquet, dans la même version (elle est écrite dans le nom du zip).
 
+## À savoir en plus
+
+- **Objets :** ils se prennent avec une roue, en maintenant le stick droit enfoncé. Les étuis et le corps visible ne sont plus là.
+- **Zeus (génération d'images) est allumé dès le premier lancement.** Il choisit tout seul entre x2, x3 et x4, selon ce que ton PC arrive à tenir. Rien à régler. Pour l'éteindre ou le rallumer : dans le casque, menu UEVR, page « Script UI », tout en haut, case « MGEN Zeus » ; ton choix est gardé. Si le jeu plante deux fois de suite au démarrage de Zeus ou à l'arrivée dans une carte, Zeus reste éteint au lancement suivant et le menu te le dit : coche la case pour le rallumer. Avec Zeus, l'arme peut laisser des traînées transparentes et son contour peut onduler un peu, surtout en x4 et sur les cartes claires : c'est notre prochain chantier. Lampe serrée : le dédoublement de la tache est réduit.
+- **Essayé seulement sur :** une NVIDIA RTX 5070 Ti (16 Go), Quest 3 par Virtual Desktop, 72 Hz. Cartes plus petites, cartes sans DLSS (GTX), AMD, Intel, Quest Link et SteamVR : pas essayé, donc je ne promets rien. Si tu en essaies une et que ça plante ou saccade, décoche la case « MGEN Zeus ».
+- **Ne change pas « Resolution Scale » pendant une partie :** Zeus s'arrête jusqu'au prochain lancement du jeu.
+- **La caméra spectateur est éteinte au départ.** Elle filme ta partie vue de l'extérieur, pour l'enregistrer ou la diffuser, et elle demande un PC puissant. Pour l'allumer le temps d'une séance : appuie sur F10. Pour la garder allumée : dans le menu du casque, ouvre Script UI, déplie « CAMERA SPECTATEUR (MGEN Director Cam) » et coche « Camera active ». Une mise à jour éteint de nouveau la caméra : si tu t'en servais, rallume-la.
+- **Un message d'erreur peut apparaître quand tu fermes le jeu.** Il arrive après la partie.
+- **Les cartes du mode zombie sont écrites dans les deux langues** (le français en premier).
+- **Lampe d'arme :** du faisceau large au serré : main gauche près de la lampe, sans le grip, gâchette gauche tenue, tourne le poignet (8 crans, une petite vibration chacun, gardé d'une partie à l'autre). Tourne vers la droite, comme on serre une vis, pour un faisceau plus serré. Si ton arme est dans la main gauche, ta main libre est la droite : même geste avec elle. Un appui court allume ou éteint toujours la lampe.
+
 ## Mettre à jour, réparer, désinstaller
 
-Extrais le nouveau zip, double-clique sur `INSTALL-BODYCAM-VR.bat`, puis **Mettre à jour / réparer**. Si seul le mod a changé, il n'y a rien à retélécharger. Pour ajouter le mode zombie après coup : le même fichier, puis **Ajouter le mode zombie**.
+Tu as déjà le mod ? Mise à jour en 7 étapes :
+
+1. Ferme le jeu et MGEN.
+2. Télécharge le dernier zip, -FR ou -EN selon ta langue.
+3. Clic droit dessus > **Extraire tout**.
+4. Double-clique sur `INSTALL-BODYCAM-VR.bat`.
+5. Choisis ta langue (premier écran).
+6. Clique sur **Mettre à jour / réparer**.
+7. Lance le jeu avec l'icône **BODYCAM VR** de ton Bureau.
+
+**Gardé après la mise à jour :** tes choix de rechargement manuel, vibrations, son, visée et main préférée. **L'ambidextre est maintenant allumé, aussi pour toi si tu n'avais jamais choisi.** Un choix déjà fait est gardé. Pour revenir en droitier : dans le menu du casque, ouvre Script UI > BODYCAM VR > Mains > « L'arme passe d'une main à l'autre » > Non, puis relance le jeu. **Remplacé par le paquet :** recul, animation et poses des armes, lampes et leurs deux bouts de faisceau (tu passes de l'un à l'autre avec le poignet), et la façon de porter tes objets (roue des objets). Ils sont déjà réglés pour toi et ne se modifient pas. **Zeus s'allume maintenant tout seul.** S'il est éteint après la mise à jour parce que tu l'avais éteint, coche la case « MGEN Zeus ».
+
+**Le mode zombie change :** épouvantail et momie, nouvelle extraction, nouvelle règle des bombes, pas du géant. Pour enlever le screamer de la momie : Script UI > BODYCAM VR > Zombie, décoche **Jump scares** (la momie vient quand même).
+
+**Mode zombie :** installé avec la 0.2.3, il est mis à jour par le même bouton « Mettre à jour / réparer » (scripts seulement, même pak, rien à retélécharger). Si un bouton « Ajouter » ou « Refaire le mode zombie » reste affiché, il n'a pas été mis à jour ; ce bouton retélécharge 62 Go. **Changer la langue plus tard :** Appuie sur les deux sticks en même temps (clavier : Inser). Dans la liste de gauche, sous LuaLoader, ouvre « Script UI ». Juste sous MGEN Zeus, ou tout en haut si Zeus n'est pas affiché, tu trouves « Language / Langue : English | Français » : ouvre la liste à côté et choisis ta langue. Toutes nos pages changent aussitôt, sans relancer. Ou relance `INSTALL-BODYCAM-VR.bat` et choisis l'autre langue.
+
+Si seul le mod a changé, il n'y a rien à retélécharger. Pour ajouter le mode zombie après coup : le même fichier, puis **Ajouter le mode zombie**.
 
 Pour désinstaller : le même fichier, puis **Désinstaller**. Ton ancien profil VR est remis à sa place. Ta version de Bodycam sur Steam et tes sauvegardes ne sont jamais touchées.
 
@@ -68,6 +96,8 @@ Pour désinstaller : le même fichier, puis **Désinstaller**. Ton ancien profil
 | « Arrêt de sécurité » | Quelque chose d'inattendu a été trouvé. Rien n'a été changé. N'efface rien, envoie le journal. |
 | L'antivirus bloque un fichier | Le mod entre dans le jeu, certains antivirus s'en méfient. Autorise le dossier du jeu si tu fais confiance au paquet, puis relance. |
 | « Le jeu a changé » | L'ancienne version n'est plus la bonne. Relance l'installation : elle répare. |
+| « Le manifeste ne correspond pas au programme MGEN installé. » | Les fichiers de MGEN ne sont pas ceux que le paquet attend. Relance `INSTALL-BODYCAM-VR.bat`, puis clique « Update / repair ». |
+| « Argument MGEN inconnu. » | MGEN a été lancé avec une option qu'il ne connaît pas. Relance le jeu depuis le raccourci BODYCAM VR ; si ça revient, lance `INSTALL-BODYCAM-VR.bat` et clique « Update / repair ». |
 
 > Besoin d'aide ? Clique « Ouvrir le journal » et envoie le fichier à MikeGyVR. Ton nom d'utilisateur Windows y est caché ; relis-le quand même avant.
 >
