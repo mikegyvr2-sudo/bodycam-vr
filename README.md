@@ -2,6 +2,21 @@
 
 **English below** · **[Version française plus bas](#français)**
 
+> [!CAUTION]
+> # ⚠️ DO NOT PLAY THE MOD ON YOUR NORMAL STEAM BODYCAM
+> **The mod does NOT work with the current version of Bodycam.** It only works with the **older version**, which **the installer downloads for you** with your Steam account.
+> - You only need to **own** Bodycam on Steam: **no need to install it** from your Steam library.
+> - Start the game **only with the desktop icon** created by the installer, **never from Steam**.
+> - Errors such as "Access denied" / "Injection not confirmed" or a crash at start usually mean the wrong version is running.
+
+> [!CAUTION]
+> # ⚠️ NE JOUE PAS AU MOD SUR TA BODYCAM STEAM NORMALE
+> **Le mod ne marche PAS avec la version actuelle de Bodycam.** Il marche seulement avec l'**ancienne version**, que **l'installateur télécharge pour toi** avec ton compte Steam.
+> - Il faut juste **posséder** Bodycam sur Steam : **inutile de l'installer** depuis ta bibliothèque.
+> - Lance le jeu **uniquement avec l'icône du Bureau** créée par l'installateur, **jamais depuis Steam**.
+> - Les erreurs comme « Accès refusé » / « Injection non confirmée » ou un plantage au lancement viennent souvent d'une mauvaise version.
+
+
 ## English
 
 Bodycam in virtual reality, with a zombie mode. Windows 10 / 11.
