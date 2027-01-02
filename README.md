@@ -10,7 +10,7 @@
 > - Errors such as "Access denied" / "Injection not confirmed" or a crash at start usually mean the wrong version is running.
 
 > [!CAUTION]
-> # ⚠️ NE JOUE PAS AU MOD SUR TA BODYCAM STEAM NORMALE
+> # ⚠️ NE JOUE PAS AU MOD SUR LE JEU BODYCAM NORMAL DE STEAM
 > **Le mod ne marche PAS avec la version actuelle de Bodycam.** Il marche seulement avec l'**ancienne version**, que **l'installateur télécharge pour toi** avec ton compte Steam.
 > - Il faut juste **posséder** Bodycam sur Steam : **inutile de l'installer** depuis ta bibliothèque.
 > - Lance le jeu **uniquement avec l'icône du Bureau** créée par l'installateur, **jamais depuis Steam**.
@@ -207,7 +207,7 @@ Le mode zombie change dans cette version :
 
 **[Guide complet](GUIDE-FR.md)** · [PDF](GUIDE-FR.pdf)
 
-- **Tu as déjà l'ancienne Bodycam (0.8.12) ?** Elle n'est pas retéléchargée : clique **J'ai déjà l'ancienne Bodycam** si elle n'est pas trouvée toute seule.
+- **Tu as déjà l'ancienne version de Bodycam (0.8.12) ?** Elle n'est pas retéléchargée : clique **J'ai déjà l'ancienne Bodycam** si elle n'est pas trouvée toute seule.
 - **Aucun fichier du jeu n'est dans le zip.** Steam télécharge le jeu avec ton compte.
 - **Ta version normale de Bodycam sur Steam n'est jamais touchée.** Pour revenir en arrière : le même fichier, puis **Désinstaller**.
 - Paquet non officiel. Bodycam est un jeu de Reissad Studio. Merci à praydog (UEVR) et à tous ceux cités dans le zip (`files/licences/CREDITS.txt`).
