@@ -37,7 +37,7 @@ Même fichier, même bouton INSTALLER : elle n'est pas retéléchargée. Si l'in
 | Étape | Ce qui se passe | Durée |
 |---|---|---|
 | Vérifier le PC | Le zip est complet, Steam est là, il y a la place. Rien n'est changé. | 1 min |
-| Ancienne Bodycam | Steam télécharge la version 0.8.12, sans anti-triche, avec ton compte (60 Go). Elle est rangée dans un dossier à part. | selon ta ligne |
+| Ancienne version de Bodycam | Steam télécharge la version 0.8.12, sans anti-triche, avec ton compte (60 Go). Elle est rangée dans un dossier à part. | selon ta ligne |
 | Mod VR | MGEN, le profil VR et l'icône BODYCAM VR : **tu peux déjà jouer**. Ton ancien profil VR, si tu en as un, est gardé à côté. S'il manque à Windows des composants Microsoft, ils sont installés : clique Oui. | 1 min |
 | Fichiers du mode zombie | Steam télécharge la version 0.9 (62 Go). Elle sert seulement de réserve : elle n'est jamais lancée ni modifiée. | selon ta ligne |
 | Mode zombie | Il est fabriqué sur ton PC à partir de ces fichiers. Aucun fichier du jeu n'est dans le zip. | 10 à 30 min |
