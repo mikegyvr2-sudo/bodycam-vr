@@ -207,7 +207,7 @@ Le mode zombie change dans cette version :
 
 **[Guide complet](GUIDE-FR.md)** · [PDF](GUIDE-FR.pdf)
 
-- **Tu as déjà l'ancienne version de Bodycam (0.8.12) ?** Elle n'est pas retéléchargée : clique **J'ai déjà l'ancienne Bodycam** si elle n'est pas trouvée toute seule.
+- **Tu as déjà l'ancienne version de Bodycam (0.8.12) ?** Elle n'est pas retéléchargée : clique **J'ai déjà l'ancienne version de Bodycam** si elle n'est pas trouvée toute seule.
 - **Aucun fichier du jeu n'est dans le zip.** Steam télécharge le jeu avec ton compte.
 - **Ta version normale de Bodycam sur Steam n'est jamais touchée.** Pour revenir en arrière : le même fichier, puis **Désinstaller**.
 - Paquet non officiel. Bodycam est un jeu de Reissad Studio. Merci à praydog (UEVR) et à tous ceux cités dans le zip (`files/licences/CREDITS.txt`).
