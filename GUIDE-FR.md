@@ -47,6 +47,7 @@ Tu peux arrêter à tout moment : la prochaine fois, ça reprend où ça en éta
 
 ## Jouer
 
+- Avant la première partie en VR : ouvre **Bodycam sans VR**, dans les options graphiques coupe la génération d'images du jeu si elle est allumée, quitte, puis lance **BODYCAM VR**.
 - Toujours avec l'icône **BODYCAM VR** du Bureau. **Jamais depuis Steam** : c'est l'autre version, celle avec l'anti-triche.
 - Le mode zombie : voir [Jouer aux zombies](#jouer-aux-zombies).
 - Menu du mod VR : appuie sur les deux sticks en même temps, ou touche `Inser` du clavier. **MGEN Zeus** est la génération d'images. Elle choisit seule entre x2, x3 et x4. Elle demande le choix OpenXR.

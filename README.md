@@ -17,6 +17,11 @@
 > - Les erreurs comme « Accès refusé » / « Injection non confirmée » ou un plantage au lancement viennent souvent d'une mauvaise version.
 
 
+> [!IMPORTANT]
+> Before your first VR game: open **Bodycam without VR**, in the graphics options turn the game's frame generation off if it is on, quit, then start **BODYCAM VR**.
+>
+> Avant la première partie en VR : ouvre « Bodycam sans VR », dans les options graphiques coupe la génération d'images du jeu si elle est allumée, quitte, puis lance **BODYCAM VR**.
+
 ## English
 
 Bodycam in virtual reality, with a zombie mode. Windows 10 / 11.
@@ -29,8 +34,8 @@ Bodycam in virtual reality, with a zombie mode. Windows 10 / 11.
 
 | Download | Language at start |
 |---|---|
-| **[⬇ BodycamVR-0.2.5-EN.zip](../../releases/download/v0.2.5/BodycamVR-0.2.5-EN.zip)** | English |
-| **[⬇ BodycamVR-0.2.5-FR.zip](../../releases/download/v0.2.5/BodycamVR-0.2.5-FR.zip)** | Français |
+| **[⬇ BodycamVR-0.2.6-EN.zip](../../releases/download/v0.2.6/BodycamVR-0.2.6-EN.zip)** | English |
+| **[⬇ BodycamVR-0.2.6-FR.zip](../../releases/download/v0.2.6/BodycamVR-0.2.6-FR.zip)** | Français |
 
 - Take **one** of them. Same mod, same files: only the language selected at start differs (installer, headset menu, zombie mode).
 - You can still change the language on the first screen, or later in the headset menu.
@@ -126,8 +131,8 @@ Bodycam en réalité virtuelle, avec un mode zombie. Windows 10 / 11.
 
 | Télécharger | Langue au départ |
 |---|---|
-| **[⬇ BodycamVR-0.2.5-FR.zip](../../releases/download/v0.2.5/BodycamVR-0.2.5-FR.zip)** | Français |
-| **[⬇ BodycamVR-0.2.5-EN.zip](../../releases/download/v0.2.5/BodycamVR-0.2.5-EN.zip)** | English |
+| **[⬇ BodycamVR-0.2.6-FR.zip](../../releases/download/v0.2.6/BodycamVR-0.2.6-FR.zip)** | Français |
+| **[⬇ BodycamVR-0.2.6-EN.zip](../../releases/download/v0.2.6/BodycamVR-0.2.6-EN.zip)** | English |
 
 - Prends-en **un seul**. Même mod, mêmes fichiers : seule la langue choisie au départ change (installateur, menu du casque, mode zombie).
 - Tu peux encore changer de langue sur le premier écran, ou plus tard dans le menu du casque.
