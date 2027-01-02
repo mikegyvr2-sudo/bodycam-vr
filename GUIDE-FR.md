@@ -26,7 +26,7 @@ Par défaut, le jeu va sur le disque de Steam. Tu peux en choisir un autre : **C
 
 ## Tu as déjà l'ancienne version de Bodycam (0.8.12)
 
-Même fichier, même bouton INSTALLER : elle n'est pas retéléchargée. Si l'installateur ne la trouve pas tout seul, clique **J'ai déjà l'ancienne Bodycam** et montre son dossier.
+Même fichier, même bouton INSTALLER : elle n'est pas retéléchargée. Si l'installateur ne la trouve pas tout seul, clique **J'ai déjà l'ancienne version de Bodycam** et montre son dossier.
 
 - Si elle est à la place du jeu Steam (`steamapps\common\Bodycam`), il la copie à part, pour que Steam ne la mette pas à jour. La copie prend 60 Go ; la tienne n'est pas touchée.
 - Si elle est dans le dossier de téléchargement de la console Steam (`steamapps\content`), il la range dans `Bodycam_VR`, à la racine du disque.
@@ -37,7 +37,7 @@ Même fichier, même bouton INSTALLER : elle n'est pas retéléchargée. Si l'in
 | Étape | Ce qui se passe | Durée |
 |---|---|---|
 | Vérifier le PC | Le zip est complet, Steam est là, il y a la place. Rien n'est changé. | 1 min |
-| Ancienne version de Bodycam | Steam télécharge la version 0.8.12, sans anti-triche, avec ton compte (60 Go). Elle est rangée dans un dossier à part. | selon ta ligne |
+| Ancienne Bodycam | Steam télécharge la version 0.8.12, sans anti-triche, avec ton compte (60 Go). Elle est rangée dans un dossier à part. | selon ta ligne |
 | Mod VR | MGEN, le profil VR et l'icône BODYCAM VR : **tu peux déjà jouer**. Ton ancien profil VR, si tu en as un, est gardé à côté. S'il manque à Windows des composants Microsoft, ils sont installés : clique Oui. | 1 min |
 | Fichiers du mode zombie | Steam télécharge la version 0.9 (62 Go). Elle sert seulement de réserve : elle n'est jamais lancée ni modifiée. | selon ta ligne |
 | Mode zombie | Il est fabriqué sur ton PC à partir de ces fichiers. Aucun fichier du jeu n'est dans le zip. | 10 à 30 min |
@@ -47,7 +47,7 @@ Tu peux arrêter à tout moment : la prochaine fois, ça reprend où ça en éta
 
 ## Jouer
 
-- Avant la première partie en VR : ouvre **Bodycam sans VR**, dans les options graphiques coupe la génération d'images du jeu si elle est allumée, quitte, puis lance **BODYCAM VR**.
+- **N'active jamais la génération d'images dans les options du jeu : le jeu planterait.**
 - Toujours avec l'icône **BODYCAM VR** du Bureau. **Jamais depuis Steam** : c'est l'autre version, celle avec l'anti-triche.
 - Le mode zombie : voir [Jouer aux zombies](#jouer-aux-zombies).
 - Menu du mod VR : appuie sur les deux sticks en même temps, ou touche `Inser` du clavier. **MGEN Zeus** est la génération d'images. Elle choisit seule entre x2, x3 et x4. Elle demande le choix OpenXR.

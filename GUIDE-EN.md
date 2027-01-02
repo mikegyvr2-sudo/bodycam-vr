@@ -47,7 +47,7 @@ You can stop at any time: it resumes where it was next time. If the zombie mode 
 
 ## Play
 
-- Before your first VR game: open **Bodycam without VR**, in the graphics options turn the game's frame generation off if it is on, quit, then start **BODYCAM VR**.
+- **Never turn on frame generation in the game options: the game would crash.**
 - Always with the **BODYCAM VR** icon on the Desktop. **Never from Steam**: that is the other version, the one with the anti-cheat.
 - The zombie mode: see [How to play zombies](#how-to-play-zombies).
 - VR mod menu: press both sticks at the same time, or the `Insert` key. **MGEN Zeus** is the frame generation. It picks x2, x3 or x4 by itself. It needs the OpenXR choice.
